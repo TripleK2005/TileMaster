@@ -1,0 +1,3 @@
+BGM tự động load từ assets/audio/bgm.mp3
+SFX click tile: assets/audio/click.wav
+SFX khi match 3: assets/audio/match.wav
